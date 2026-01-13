@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    margin-top: 70px;
+}
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.section {
+    padding: 60px 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#skillsBox div,
+.project {
+    margin: 10px 0;
+}
+
+.skill-card, .project-card {
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+form button {
+    background: #2c5364;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 100%;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
